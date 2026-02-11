@@ -1,0 +1,124 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "C9A36DA4",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6759004052",
+      "localizations" : [
+        {
+          "description" : "Nothing, forever. One payment. No regrets.",
+          "displayName" : "V0ID Premium Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "PREMIUM_LIFETIME",
+      "referenceName" : "V0ID PREMIUM LIFETIME",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6758951976",
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_compatibilityTimeRate" : {
+      "3" : 6
+    },
+    "_developerTeamID" : "WPKGKN3X3Z",
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 792437711.90719402,
+    "_locale" : "en_GB",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "GBR",
+    "_storeKitErrors" : [
+
+    ],
+    "_timeRate" : 15
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21927279",
+      "localizations" : [
+
+      ],
+      "name" : "V0ID Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6759003753",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Nothing, every month. Cancel anytime.",
+              "displayName" : "V0ID PREMIUM MONTHLY",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "PREMIUM",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "V0ID PREMIUM",
+          "subscriptionGroupID" : "21927279",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "5.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6759004154",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "A whole year of nothing. Save 58%.",
+              "displayName" : "V0ID PREMIUM YEARLY",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "VOIDANNUAL",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "V0ID PREMIUM ANNUAL",
+          "subscriptionGroupID" : "21927279",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
